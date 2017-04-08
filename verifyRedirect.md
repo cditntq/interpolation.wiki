@@ -20,7 +20,7 @@ ___
 
 ### 示例代码
 ```json
-	http://localhost:8080/ntq/companyPositionInfo/verifyRedirect.action?phoneNumber=15123247202&&verifyCode=1
+	http://localhost:8080/ntq/companyPositionInfo/verifyRedirect.action?phoneNumber=15123247112&verifyCode=1
 ```
 ___
 ### 响应参数
@@ -28,18 +28,18 @@ ___
 | :----------  | :------------  | :------- | :--------------------- |
 | success      | boolean        | 是       | 请求是否成功 true-成功(允许跳转) false-失败(跳转失败)   |
 | message      | String         | 是       | 响应中文信息            |
-| code|        | int            | 是       | 响应码
+| code      | int            | 是       | 响应码                 |
 | data         | List           | 否        | 响应的值:该处为null |
 
 ### 示例代码
 ```json
     // 
-    // 例如： http://localhost:8080/ntq/companyPositionInfo/verifyRedirect.action?phoneNumber=15123247202&&verifyCode=1
+    // 例如： http://localhost:8080/ntq/companyPositionInfo/verifyRedirect.action?phoneNumber=15123247211&verifyCode=1
 	{
-    "success": true,
-    "code": 1000,
-    "message": "操作成功",
-    "data": null
+        "success": true,
+        "code": 1000,
+        "message": "操作成功",
+        "data": null
        }
 
 
