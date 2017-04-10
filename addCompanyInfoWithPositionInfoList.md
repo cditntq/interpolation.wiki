@@ -53,7 +53,6 @@ ___
 ### 示例代码
 ```json
     // 
-    // 例如： http://localhost:8080/ntq/companyInfo/verifyRedirect.action?phoneNumber=15123247211&verifyCode=1
 	{
         "success": true,
         "code": 4000,
