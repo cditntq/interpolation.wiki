@@ -1,6 +1,6 @@
 # 获取信息  
 ## 接口描述  
-此接口用于已发布的企业登录到详情页面的验证  
+此接口用于未发布的公司初次录入公司信息以及相关的职位
 
 
 ## 接口地址
@@ -12,31 +12,59 @@ ___
 
 ## 接口参数说明
 ### 请求参数  
-| 字段名称     | 类型           | 是否必须  | 字段描述               |
-| :---------- | :------------  | :------- | :--------------------- |
-| companyInfo | CompanyInfos        | 是       | 公司信息    |
-| companyPositionInfosWithBlobList  | CompanyPositionInfosWithBlobList           | 是      | 公司发布职位的集合 |
+| 字段名称                             | 类型                               | 是否必须 | 字段描述      |
+| :------------------------------- | :------------------------------- | :--- | :-------- |
+| companyInfo                      | CompanyInfos                     | 是    | 公司信息      |
+| companyPositionInfosWithBlobList | CompanyPositionInfosWithBlobList | 是    | 公司发布职位的集合 |
 
 - CompanyInfos类性的字段
 
-| 字段名称     | 类型           | 是否必须  | 字段描述               |
-| :---------- | :------------  | :------- | :--------------------- |
-| id | long        | 否     | 公司信息    |
-| companyName  | String         | 是      | 公司名称 |
-| companyPhone  | long         | 是      | 公司联系电话|
-| resumeMail  | String         | 是      | 简历投递邮箱|
-| contactWeixinId  | String         | 是      | 联系人微信|
-| recruitType  | int         | 是      | 招聘类型|
-| companyType  | int         | 是      | 企业类型|
-| serverCreateDate  | date         | 否      | 创建时间|
-| serverUpdateDate  | date         | 否      | 更新时间|
-| isNewlyEstablished  | int         | 是      | 是否为创业公司|
-| financingType  | int         | 是      | 融资状况|
-| isValid  | int         | 否      | 是否有效|
-| recruiterName  | String         | 是      | 招聘人姓名|
-| companySynopsis  | String         | 是      | 公司简介|
+| 字段名称               | 类型     | 是否必须 | 字段描述                   |
+| :----------------- | :----- | :--- | :--------------------- |
+| id                 | long   | 否    | 公司信息                   |
+| companyName        | String | 是    | 公司名称                   |
+| companyPhone       | long   | 是    | 公司联系电话                 |
+| resumeMail         | String | 是    | 简历投递邮箱                 |
+| contactWeixinId    | String | 是    | 联系人微信                  |
+| recruitType        | int    | 是    | 招聘类型(招聘类型，1-内推，2-HR招聘) |
+| companyType        | int    | 是    | 企业类型(1-民营，2-国企，3-外企)   |
+| serverCreateDate   | date   | 否    | 创建时间                   |
+| serverUpdateDate   | date   | 否    | 更新时间                   |
+| isNewlyEstablished | int    | 是    | 是否为创业公司                |
+| financingType      | int    | 是    | 融资状况                   |
+| isValid            | int    | 否    | 是否有效(1-有效，2-无效)        |
+| recruiterName      | String | 是    | 招聘人姓名                  |
+| companySynopsis    | String | 是    | 公司简介                   |
+
+- CompanyPositionInfosWithBlob类性的字段
+
+| 字段名称                 | 类型         | 是否必须 | 字段描述                                     |
+| :------------------- | :--------- | :--- | :--------------------------------------- |
+| id                   | long       | 否    | 公司信息                                     |
+| companyInfosId       | long       | 是    | 公司id                                     |
+| positionNo           | long       | 是    | 职位编号（企业类别（民营、国企、外企）+企业信息表主键ID+年+月+日+三位编号。11170402001） |
+| positionName         | String     | 是    | 职位信息                                     |
+| highSalary           | BigDecimal | 是    | 最高薪资                                     |
+| lowSalary            | BigDecimal | 是    | 最低薪资)                                    |
+| positionType         | int        | 是    | 职位类型（1-全职，2-兼职，3-实习）                     |
+| qualificationsType   | int        | 是    | 学历条件（1-高中，2-大专，3-本科，4-硕士，5-博士，6-其他，7-不限） |
+| positionDesc         | String     | 是    | 职位描述                                     |
+| positionRequirements | String     | 是    | 职位要求                                     |
+| lowWorkingLife       | Integer    | 是    | 最低工作年限                                   |
+| highWorkingLife      | Integer    | 是    | 最高工作年限                                   |
+| workAddress          | String     | 是    | 工作地点                                     |
+| serverCreateDate     | date       | 否    | 创建时间                                     |
+| serverUpdateDate     | date       | 否    | 更新时间                                     |
+| deadline             | date       | 是    | 有效期                                      |
+| isDiscussPersonally  | int        | 是    | 是否面议(1-是，2-否)                                    |
+| isValid              | int        | 否    | 是否有效(1-有效，2-无效)                          |
+| postionStatus        | Long       | 是    | 职位状态（1-待审核、2-已发布、3-拒绝发布、4-待下架、5-已下架）                                    |
+| publishTime          | date       | 是    | 发布时间                                     |
+
+
 
 ### 示例代码
+
 ```json
 	{
         "companyInfo":{
@@ -61,12 +89,12 @@ ___
 ```
 ___
 ### 响应参数
-| 字段名称      | 类型           | 是否必须  | 字段描述               |
-| :----------  | :------------  | :------- | :--------------------- |
-| success      | boolean        | 是       | 请求是否成功 true-成功(允许跳转) false-失败(跳转失败)   |
-| message      | String         | 是       | 响应中文信息            |
-| code      | int            | 是       | 响应码                 |
-| data         | List           | 否        | 响应的值:该处为null |
+| 字段名称    | 类型      | 是否必须 | 字段描述                                |
+| :------ | :------ | :--- | :---------------------------------- |
+| success | boolean | 是    | 请求是否成功 true-成功(允许跳转) false-失败(跳转失败) |
+| message | String  | 是    | 响应中文信息                              |
+| code    | int     | 是    | 响应码                                 |
+| data    | List    | 否    | 响应的值:该处为null                        |
 
 ### 示例代码
 ```json
