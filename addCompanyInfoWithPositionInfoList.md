@@ -17,6 +17,24 @@ ___
 | companyInfo | CompanyInfos        | 是       | 公司信息    |
 | companyPositionInfosWithBlobList  | CompanyPositionInfosWithBlobList           | 是      | 公司发布职位的集合 |
 
+- CompanyInfos类性的字段
+
+| 字段名称     | 类型           | 是否必须  | 字段描述               |
+| :---------- | :------------  | :------- | :--------------------- |
+| id | long        | 否     | 公司信息    |
+| companyName  | String         | 是      | 公司名称 |
+| companyPhone  | long         | 是      | 公司联系电话|
+| resumeMail  | String         | 是      | 简历投递邮箱|
+| contactWeixinId  | String         | 是      | 联系人微信|
+| recruitType  | int         | 是      | 招聘类型|
+| companyType  | int         | 是      | 企业类型|
+| serverCreateDate  | date         | 否      | 创建时间|
+| serverUpdateDate  | date         | 否      | 更新时间|
+| isNewlyEstablished  | int         | 是      | 是否为创业公司|
+| financingType  | int         | 是      | 融资状况|
+| isValid  | int         | 否      | 是否有效|
+| recruiterName  | String         | 是      | 招聘人姓名|
+| companySynopsis  | String         | 是      | 公司简介|
 
 ### 示例代码
 ```json
