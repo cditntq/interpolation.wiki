@@ -4,7 +4,7 @@
 
 
 ## 接口地址
-    HTTP请求方式: GET
+    HTTP请求方式: POST
     HTTP请求头类型: Content-Type:application/json;charset=UTF-8
     URI: companyInfo/addCompanyInfoWithPositionInfoList.action
     返回数据格式: JSON
@@ -15,7 +15,7 @@ ___
 | 字段名称                             | 类型                               | 是否必须 | 字段描述      |
 | :------------------------------- | :------------------------------- | :--- | :-------- |
 | companyInfo                      | CompanyInfos                     | 是    | 公司信息      |
-| companyPositionInfosWithBlobList | CompanyPositionInfosWithBlobList | 是    | 公司发布职位的集合 |
+| companyPositionInfosWithBlobList | CompanyPositionInfosWithBlob | 是    | 公司发布职位的集合 |
 
 - CompanyInfos类性的字段
 
@@ -83,7 +83,7 @@ ___
         "recruiterName":"杨爽",
         "companySynopsis":null
        },
-      "companyPositionInfoList":[{"positionDesc":"test"}]
+      "companyPositionInfosWithBlobList":[{"positionDesc":"test"}]
 	
 }
 ```
