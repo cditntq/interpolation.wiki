@@ -47,6 +47,7 @@ ___
 ### 示例代码
 
 ```json
+//http://localhost:8080/ntq/companyPositionInfo/addCompanyPositionInfo.action
 	{
     "id": "",
     "companyInfosId": "",
