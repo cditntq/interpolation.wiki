@@ -6,7 +6,7 @@
 ## 接口地址
     HTTP请求方式: GET
     HTTP请求头类型: Content-Type:application/json;charset=UTF-8
-    URI: companyInfo/verifyRedirect.action?phoneNumber=15123247211&&verifyCode=1
+    URI: companyInfo/verifyMessageCode.action?phoneNumber=15123247211&&verifyCode=1
     返回数据格式: JSON
 ___
 
@@ -20,7 +20,7 @@ ___
 
 ### 示例代码
 ```json
-	http://localhost:8080/ntq/companyInfo/verifyRedirect.action?phoneNumber=15123247112&verifyCode=1
+	http://localhost:8080/ntq/companyInfo/verifyMessageCode.action?phoneNumber=15123247112&verifyCode=1
 ```
 ___
 ### 响应参数
@@ -34,7 +34,7 @@ ___
 ### 示例代码
 ```json
     // 
-    // 例如： http://localhost:8080/ntq/companyInfo/verifyRedirect.action?phoneNumber=15123247211&verifyCode=1
+    // 例如： http://localhost:8080/ntq/companyInfo/verifyMessageCode.action?phoneNumber=15123247211&verifyCode=1
 	{
         "success": true,
         "code": 1000,
