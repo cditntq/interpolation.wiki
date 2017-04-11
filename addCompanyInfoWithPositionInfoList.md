@@ -12,9 +12,9 @@ ___
 
 ## 接口参数说明
 ### 请求参数  
-| 字段名称                             | 类型                               | 是否必须 | 字段描述      |
-| :------------------------------- | :------------------------------- | :--- | :-------- |
-| companyInfo                      | CompanyInfos                     | 是    | 公司信息      |
+| 字段名称                             | 类型                           | 是否必须 | 字段描述      |
+| :------------------------------- | :--------------------------- | :--- | :-------- |
+| companyInfo                      | CompanyInfos                 | 是    | 公司信息      |
 | companyPositionInfosWithBlobList | CompanyPositionInfosWithBlob | 是    | 公司发布职位的集合 |
 
 - CompanyInfos类性的字段
@@ -40,9 +40,9 @@ ___
 
 | 字段名称                 | 类型         | 是否必须 | 字段描述                                     |
 | :------------------- | :--------- | :--- | :--------------------------------------- |
-| id                   | long       | 否    | 职位id                                   |
+| id                   | long       | 否    | 职位id                                     |
 | companyInfosId       | long       | 是    | 公司id                                     |
-| positionNo           | long       | 是    | 职位编号职位编号：年月日+00001 如：2017040100001 |
+| positionNo           | long       | 是    | 职位编号职位编号：年月日+00001 如：2017040100001       |
 | positionName         | String     | 是    | 职位信息                                     |
 | highSalary           | BigDecimal | 是    | 最高薪资                                     |
 | lowSalary            | BigDecimal | 是    | 最低薪资)                                    |
@@ -55,11 +55,11 @@ ___
 | workAddress          | String     | 是    | 工作地点                                     |
 | serverCreateDate     | date       | 否    | 创建时间                                     |
 | serverUpdateDate     | date       | 否    | 更新时间                                     |
-| deadline             | date       | 是    | 有效期                                      |
-| isDiscussPersonally  | int        | 是    | 是否面议(1-是，2-否)                                    |
+| deadline             | date       | 否    | 有效期                                      |
+| isDiscussPersonally  | int        | 是    | 是否面议(1-是，2-否)                            |
 | isValid              | int        | 否    | 是否有效(1-有效，2-无效)                          |
-| postionStatus        | Long       | 是    | 职位状态（1-待审核、2-已发布、3-拒绝发布、4-待下架、5-已下架）                                    |
-| publishTime          | date       | 是    | 发布时间                                     |
+| postionStatus        | Long       | 是    | 职位状态（1-待审核、2-已发布、3-拒绝发布、4-待下架、5-已下架）     |
+| publishTime          | date       | 否    | 发布时间                                     |
 
 
 
