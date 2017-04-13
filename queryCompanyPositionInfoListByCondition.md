@@ -41,9 +41,6 @@ ___
   {
       "pageNo": 1,
       "pageSize": 15,
-      "totalRecord": 0,
-      "totalPage": 0,
-      "results": null,
       "params": {
        "positionName": "高级java"
        "publishTime":"",
