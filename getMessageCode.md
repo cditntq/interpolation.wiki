@@ -4,7 +4,7 @@
 
     HTTP请求方式: GET
     HTTP请求头类型: Content-Type:application/json;charset=UTF-8
-    URI: companyInfo/getVerifyMessageCode.action?phoneNumber=15123247211&&verifyCode=1
+    URI: companyInfo/getVerifyMessageCode.action?phoneNumber=15123247211
     返回数据格式: JSON
 ___
 
@@ -17,7 +17,7 @@ ___
 
 ### 示例代码
 ```json
-	http://localhost:8080/ntq/companyInfo/getVerifyMessageCode.action?phoneNumber=15123247112
+	http://localhost:8080/ntq/companyInfo/getMessageCode.action?phoneNumber=15123247112
 ```
 ___
 ### 响应参数
