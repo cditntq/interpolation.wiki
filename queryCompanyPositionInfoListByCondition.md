@@ -6,7 +6,7 @@
 ## 接口地址
     HTTP请求方式: POST
     HTTP请求头类型: Content-Type:application/json;charset=UTF-8
-    URI:ompanyPositionInfo/queryCompanyPositionInfoListByCondition.action
+    URI:ompanyInfo/queryCompanyPositionInfoListByCondition.action
     返回数据格式: JSON
 ___
 
@@ -63,7 +63,7 @@ ___
 
 ### 示例代码
 ```json
-    //http://localhost:8080/ntq/companyPositionInfo/queryCompanyPositionInfoListByCondition.action
+    //http://localhost:8080/ntq/companyInfo/queryCompanyPositionInfoListByCondition.action
 	{
   "pageNo": 1,
   "pageSize": 15,
