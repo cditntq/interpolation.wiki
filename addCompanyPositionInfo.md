@@ -5,7 +5,7 @@
 ## 接口地址
     HTTP请求方式: POST
     HTTP请求头类型: Content-Type:application/json;charset=UTF-8
-    URI: companyPositionInfo/addCompanyPositionInfo.action
+    URI: companyInfo/addCompanyPositionInfo.action
     返回数据格式: JSON
 ___
 
