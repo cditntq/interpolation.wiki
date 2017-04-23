@@ -6,7 +6,7 @@
 ## 接口地址
     HTTP请求方式: POST
     HTTP请求头类型: Content-Type:application/json;charset=UTF-8
-    URI: companyPositionInfo/queryJobSeekerInfoVoList.action
+    URI: companyInfo/queryJobSeekerInfoVoList.action
     返回数据格式: JSON
 ___
 ## 接口参数说明
@@ -27,7 +27,7 @@ ___
 
 | 字段名称         | 类型     | 是否必须 | 字段描述 |
 | :----------- | :----- | :--- | :--- |
-| positionNo   | int    | 是    | 职位编号 |
+| positionId  | int    | 是    | 职位id |
 
 ### 示例代码
 
@@ -36,7 +36,7 @@ ___
       "pageNo": 1,
       "pageSize": 15,
       "params": {
-       "positionNo": "20170411000001"
+       "positionId": "1"
       }
 
   }
@@ -55,7 +55,7 @@ ___
 
 ### 示例代码
 ```json
-    //http://localhost:8080/ntq/companyPositionInfo/queryJobSeekerInfoVoList.action
+    //http://localhost:8080/ntq/companyInfo/queryJobSeekerInfoVoList.action
 {
   "pageNo": 1,
   "pageSize": 15,
@@ -74,7 +74,7 @@ ___
     }
   ],
   "params": {
-    "positionNo": "20170411000001"
+    "positionId": "1"
   },
   "success": true
 }
