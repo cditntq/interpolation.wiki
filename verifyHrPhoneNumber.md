@@ -1,12 +1,12 @@
 # 获取信息  
 ## 接口描述  
-此接口用于未发布职位的的企业录入自身信息  
+此接口用于未发布职位的的企业录入自身信息时验证码校验  
 
 
 ## 接口地址
     HTTP请求方式: GET
     HTTP请求头类型: Content-Type:application/json;charset=UTF-8
-    URI: companyInfo/verifyMessageCode.action?phoneNumber=15123247211&&verifyCode=1
+    URI: companyInfo/verifyHrPhoneNumber.action?phoneNumber=15123247211&&verifyCode=1
     返回数据格式: JSON
 ___
 
