@@ -31,7 +31,7 @@ ___
 | serverCreateDate   | date   | 否    | 创建时间                   |
 | serverUpdateDate   | date   | 否    | 更新时间                   |
 | isNewlyEstablished | int    | 是    | 是否为创业公司                |
-| financingType      | int    | 是    | 融资状况                   |
+| financingType      | int    | 是    | 融资状况（融资情况.1-preA，2-A，3-A+，4-B，5-B+，6-无融资）                   |
 | isValid            | int    | 否    | 是否有效(1-有效，2-无效)        |
 | recruiterName      | String | 是    | 招聘人姓名                  |
 | companySynopsis    | String | 是    | 公司简介                   |
