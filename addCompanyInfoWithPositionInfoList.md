@@ -30,7 +30,7 @@ ___
 | companyType        | int    | 是    | 企业类型(1-民营，2-国企，3-外企)   |
 | serverCreateDate   | date   | 否    | 创建时间                   |
 | serverUpdateDate   | date   | 否    | 更新时间                   |
-| isNewlyEstablished | int    | 是    | 是否为创业公司                |
+| isNewlyEstablished | int    | 是    | 是否为创业公司（是否为创业公司。1-是，2-否）               |
 | financingType      | int    | 是    | 融资状况（融资情况.1-preA，2-A，3-A+，4-B，5-B+，6-无融资）                   |
 | isValid            | int    | 否    | 是否有效(1-有效，2-无效)        |
 | recruiterName      | String | 是    | 招聘人姓名                  |
