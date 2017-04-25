@@ -35,6 +35,7 @@ ___
 | isValid            | int    | 否    | 是否有效(1-有效，2-无效)        |
 | recruiterName      | String | 是    | 招聘人姓名                  |
 | companySynopsis    | String | 是    | 公司简介                   |
+| companyBenefit   | String | 是    | 公司福利                 |
 
 - CompanyPositionInfosWithBlob类性的字段
 
