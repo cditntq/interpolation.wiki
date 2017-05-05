@@ -82,9 +82,31 @@ ___
         "financingType":1,
         "isValid":1,
         "recruiterName":"杨爽",
-        "companySynopsis":null
+        "companySynopsis":"简介",
+       "companyBenefit":"公司福利"
        },
-      "companyPositionInfosWithBlobList":[{"positionDesc":"test"}]
+      "companyPositionInfosWithBlobList":[	{
+    "id": "",
+    "companyInfosId": "",
+    "positionNo": 20170411000001,
+    "positionName": "高级开发",
+    "highSalary": 300,
+    "lowSalary": 200,
+    "positionType": 1,
+    "qualificationsType": 1,
+    "lowWorkingLife": 1,
+    "highWorkingLife": 3,
+    "workAddress": "天府新区xxx大道",
+    "isValid": 1,
+    "serverCreateDate": 1491894272290,
+    "serverUpdateDate": 1491894272290,
+    "deadline": null,
+    "isDiscussPersonally": 1,
+    "postionStatus": 1,
+    "publishTime": null,
+    "positionDesc": "职位信息",
+    "positionRequirements": "具备xxx技能,从入门到放弃"
+}]
 	
 }
 ```
