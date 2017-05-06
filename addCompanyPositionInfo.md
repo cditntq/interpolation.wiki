@@ -22,8 +22,8 @@ ___
 | 字段名称                 | 类型         | 是否必须 | 字段描述                                     |
 | :------------------- | :--------- | :--- | :--------------------------------------- |
 | id                   | long       | 否    | 职位id                                     |
-| companyInfosId       | long       | 是    | 公司id                                     |
-| positionNo           | long       | 是    | 职位编号职位编号：年月日+00001 如：2017040100001       |
+| companyInfosId       | long       | 否    | 公司id                                     |
+| positionNo           | long       | 否    | 职位编号职位编号：年月日+00001 如：2017040100001       |
 | positionName         | String     | 是    | 职位信息                                     |
 | highSalary           | BigDecimal | 是    | 最高薪资                                     |
 | lowSalary            | BigDecimal | 是    | 最低薪资)                                    |
