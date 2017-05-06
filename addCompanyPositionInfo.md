@@ -39,7 +39,7 @@ ___
 | deadline             | date       | 否    | 有效期                                      |
 | isDiscussPersonally  | int        | 是    | 是否面议(1-是，2-否)                            |
 | isValid              | int        | 否    | 是否有效(1-有效，2-无效)                          |
-| postionStatus        | Long       | 是    | 职位状态（1-待审核、2-已发布、3-拒绝发布、4-待下架、5-已下架）     |
+| postionStatus        | Long       | 否    | 职位状态（1-待审核、2-已发布、3-拒绝发布、4-待下架、5-已下架）     |
 | publishTime          | date       | 否    | 发布时间                                     |
 
 
