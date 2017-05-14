@@ -1,8 +1,7 @@
-# 获取信息  
+# 简历上传 
 ## 接口描述
 
-## 此接口为求职者根据公司编号查询公司信息
-
+## 此接口为求职者上传简历
     HTTP请求方式: post
     HTTP请求头类型: Content-Type:application/json;charset=UTF-8
     URI: /jobSeekerInfo/addJobSeekerResume.action
